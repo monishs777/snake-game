@@ -1,0 +1,2 @@
+# Windows only: install the curses compatibility package
+windows-curses; platform_system == "Windows"
